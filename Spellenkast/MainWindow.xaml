@@ -1,0 +1,88 @@
+<Window x:Class="Spellenkast.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="540" Width="900">
+    <Grid>
+        <!-- Linkerkant -->
+        <!-- TODO: Voeg hier de Image-control (gameCoverImage) toe (links bovenaan) -->
+        <TextBlock x:Name="summaryTextBlock"
+                   Margin="20,275,0,0"
+                   Width="240"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   FontWeight="SemiBold"
+                   Text="Gespeeld: 0 / 0 spellen" />
+
+        <!-- Midden -->
+        <Label Content="Categorieën"
+               FontWeight="Bold"
+               Margin="290,15,0,0"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top" />
+        <!-- TODO: Voeg hier de ListBox voor categorieën (categoryListBox) toe -->
+
+        <Label Content="Spellen"
+               FontWeight="Bold"
+               Margin="290,192,0,0"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top" />
+        <!-- TODO: Voeg hier de ComboBox voor spellen (gameComboBox) toe -->
+        <!-- TODO: Voeg hier de CheckBox (isPlayedCheckBox) toe -->
+
+        <TextBlock x:Name="titleTextBlock"
+                   Margin="290,292,0,0"
+                   Width="260"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   Text="Titel" />
+        <TextBlock x:Name="playersTextBlock"
+                   Margin="290,320,0,0"
+                   Width="260"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   Text="Spelers" />
+        <TextBlock x:Name="descriptionTextBlock"
+                   Margin="290,346,0,0"
+                   Width="260"
+                   Height="110"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   Text="Beschrijving" />
+
+        <!-- Rechterkant -->
+        <Label Content="Jouw score (1 - 10)"
+               FontWeight="Bold"
+               Margin="590,15,0,0"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top" />
+        <!-- TODO: Voeg hier de Slider (scoreSlider) en scoreValueTextBlock toe -->
+
+        <Button x:Name="rateButton"
+                Content="Beoordeel spel"
+                Width="240"
+                Height="32"
+                Margin="590,104,0,0"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top" />
+
+        <TextBlock x:Name="feedbackTextBlock"
+                   Margin="590,144,0,0"
+                   Width="240"
+                   Height="36"
+                   HorizontalAlignment="Left"
+                   VerticalAlignment="Top"
+                   TextWrapping="Wrap" />
+
+        <Label Content="Beoordeelde spellen"
+               FontWeight="Bold"
+               Margin="590,188,0,0"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top" />
+        <!-- TODO: Voeg hier de ListBox voor beoordeelde spellen (ratedGamesListBox) toe -->
+    </Grid>
+</Window>
